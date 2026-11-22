@@ -9,7 +9,7 @@
 	<key>CFBundleExecutable</key>
 	<string>GPUCheck</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.anzupop.com.ios.gpucheck</string>
+	<string>com.anzupop.ios.gpucheck</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
