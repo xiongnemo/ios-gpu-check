@@ -28,7 +28,7 @@
 - Core Image（EAGL、软件、默认上下文）、Metal（设备、计算着色器）、SceneKit（指定 OpenGL ES 2、默认）、SpriteKit。
   这几项在没有 Metal 的系统上最可能把应用带崩，所以排在最后
 
-- 包名：`com.anzupop.com.ios.gpucheck`
+- 包名：`com.anzupop.ios.gpucheck`
 - 最低 iOS 15.0，iPhone，竖屏
 - 只用 Objective-C 和系统框架，一个 `main.m`，没有 storyboard、asset catalog
 - 图标由 `mkicon.py` 生成（纯 Python）
