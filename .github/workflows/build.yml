@@ -11,7 +11,13 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+      # ProcursusTeam's ldid, the one the developer's builds sign with: build.sh signs the program with Entitlements.plist
+      # (an empty one: an ad-hoc signature) only when ldid is on the PATH, and the runner has none. (Homebrew's "ldid" is
+      # saurik's; "ldid-procursus" is ProcursusTeam's.)
+      - run: brew install ldid-procursus
       - run: bash build.sh
+      # the entitlements the program carries (none: <dict/>), in the log; ldid fails here when it did not sign it
+      - run: ldid -e build/Payload/GPUCheck.app/GPUCheck
       - uses: actions/upload-artifact@v4
         with:
           name: GPUCheck-ipa

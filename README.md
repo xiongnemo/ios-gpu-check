@@ -45,8 +45,8 @@ CC=xnu-clang SDK=$THEOS/sdks/iPhoneOS16.5.sdk ./build.sh     # a clang that targ
 
 The IPA is `build/GPUCheck.ipa`. OpenGLES is linked (the port gives an app its own OpenGL ES only if the program links
 it); Metal, SpriteKit and SceneKit are weak. With `ldid` on the PATH it is signed ad hoc with the empty
-`Entitlements.plist`. GitHub Actions builds it on macOS on every push (the run's artifact); a tag `v<version>`
-publishes it on Releases.
+`Entitlements.plist`. GitHub Actions builds it on macOS on every push (the run's artifact), with ProcursusTeam's ldid
+from Homebrew (`ldid-procursus`); a tag `v<version>` publishes it on Releases.
 
 ## Licence
 

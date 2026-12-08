@@ -38,7 +38,7 @@ CC=xnu-clang SDK=$THEOS/sdks/iPhoneOS16.5.sdk ./build.sh     # 一个面向 iOS�
 
 产物是 `build/GPUCheck.ipa`。链接 OpenGLES（移植只给链接了它的程序提供应用自己的 OpenGL ES）；Metal、SpriteKit、SceneKit
 是弱链接。PATH 上有 `ldid` 时用空的 `Entitlements.plist` 做 ad hoc 签名。每次推送 GitHub Actions 都在 macOS 上编一次
-（作为那次运行的产物保存）；打 `v<版本>` 标签时发布到 Releases。
+（作为那次运行的产物保存），用的是 Homebrew 装的 ProcursusTeam 的 ldid（`ldid-procursus`）；打 `v<版本>` 标签时发布到 Releases。
 
 ## 许可
 
